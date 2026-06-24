@@ -105,7 +105,7 @@ Tracks parking status and vehicle information.
 ## Author
 
 Nikita Tanaji Mane
-Bachelor of Computer Science Engineering
+Master of Computer Application
 D. Y. Patil Agriculture and Technical University
 
 •	Git Hub Link: https://github.com/nikitamane50/Smart-parking-system-for-smart-cities.git
