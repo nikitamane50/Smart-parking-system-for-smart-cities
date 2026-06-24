@@ -104,7 +104,7 @@ Tracks parking status and vehicle information.
 
 ## Author
 
-Amulya Shamkumar Tikare
+Nikita Tanaji Mane
 Bachelor of Computer Science Engineering
 D. Y. Patil Agriculture and Technical University
 
